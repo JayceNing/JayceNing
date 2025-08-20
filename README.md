@@ -32,9 +32,10 @@ Welcome! I'm Jayce Ning.
 * 🤖 Interested in **AGI**, **LLM** and **embodied AI**.
 * Currently serving as the **CTO** of **inspireomni.ai**.
 
-You can also visit my blog at [HewWorkshop](https://jaycening.github.io/).
+  Website of InspireOmni.ai：[HewWorkshop](https://qiwu.top/).
+  ![](./img/LOGO4.png)
 
-![](./img/LOGO4.png)
+Visit my blog at [HewWorkshop](https://jaycening.github.io/).
 
 ## 📑 Recent Study
 
