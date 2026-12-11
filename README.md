@@ -9,28 +9,28 @@
 
 <p>
   <a href="https://www.linkedin.com/in/xinyu-ning-7276743b3/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="24" alt="LinkedIn" />
   </a>
   <a href="mailto:jaycening@inspireomni.ai">
-    <img src="https://img.shields.io/badge/Email-jaycening%40inspireomni.ai-5E2B97?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-5E2B97?style=flat-square&logo=gmail&logoColor=white" height="24" alt="Email" />
   </a>
   <a href="https://qiwu.top/">
-    <img src="https://img.shields.io/badge/QiORobotics-qiwu.top-7430B2?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="QiORobotics" />
+    <img src="https://img.shields.io/badge/QiORobotics-7430B2?style=flat-square&logo=googlechrome&logoColor=white" height="24" alt="QiORobotics" />
   </a>
   <a href="https://www.xiaohongshu.com/user/profile/5fffae9b000000000100bfd2">
-    <img src="https://img.shields.io/badge/Xiaohongshu-JayceNing-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" height="26" alt="Xiaohongshu" />
+    <img src="https://img.shields.io/badge/Xiaohongshu-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" height="24" alt="Xiaohongshu" />
   </a>
   <a href="https://www.semanticscholar.org/author/Xinyu-Ning/2231792542">
-    <img src="https://img.shields.io/badge/Semantic%20Scholar-1857B6?style=flat-square&logo=semanticscholar&logoColor=white" height="26" alt="Semantic Scholar" />
+    <img src="https://img.shields.io/badge/Semantic%20Scholar-1857B6?style=flat-square&logo=semanticscholar&logoColor=white" height="24" alt="Semantic Scholar" />
   </a>
   <a href="https://www.researchgate.net/profile/Xinyu-Ning">
-    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" height="26" alt="ResearchGate" />
+    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" height="24" alt="ResearchGate" />
   </a>
   <a href="https://www.zhihu.com/people/XinyuNing">
-    <img src="https://img.shields.io/badge/Zhihu-0066FF?style=flat-square&logo=zhihu&logoColor=white" height="26" alt="Zhihu" />
+    <img src="https://img.shields.io/badge/Zhihu-0066FF?style=flat-square&logo=zhihu&logoColor=white" height="24" alt="Zhihu" />
   </a>
   <a href="https://jaycening.github.io/">
-    <img src="https://img.shields.io/badge/Blog-HewWorkshop-24292F?style=flat-square&logo=gitbook&logoColor=white" height="26" alt="Blog" />
+    <img src="https://img.shields.io/badge/Blog-24292F?style=flat-square&logo=gitbook&logoColor=white" height="24" alt="Blog" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@
 ### H1 Autonomous Mushroom Harvesting Robot
 
 <p>
-  <img src="./img/h1_harvesting.jpg" width="680" alt="QiORobotics H1 autonomous mushroom harvesting robot in real growing room" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_harvesting.jpg" width="660" alt="QiORobotics H1 autonomous mushroom harvesting robot in real growing room" />
 </p>
 
 - **Real-world production deployment**: Designed for dense, high-humidity commercial button-mushroom farms — **>99% recognition**, **>95% grasp success**, **<5% damage rate**, running entirely on-device.
@@ -86,17 +86,17 @@
 - **National Champion (Rank 1 / 25,000+)** — *9th "Datang Cup" National College Student Mobile Communication 5G Technology Competition (2022)*, National First Prize 🥇
 
 <p>
-  <img src="./img/Datang_cup_2.jpg" height="190" alt="Datang Cup 1" />
-  <img src="./img/Datang_cup_3.jpg" height="190" alt="Datang Cup 2" />
-  <img src="./img/Datang_cup_1.jpg" height="190" alt="Datang Cup 3" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Datang_cup_2.jpg" height="190" alt="Datang Cup 1" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Datang_cup_3.jpg" height="190" alt="Datang Cup 2" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Datang_cup_1.jpg" height="190" alt="Datang Cup 3" />
 </p>
 
 - **Baidu Cognitive AI Creative Competition (2022)** — Third Prize 🥉 (Creative Development Group). Built an interactive game on ERNIE 3.0 prior to ChatGPT; one of only two teams nationwide invited to present in Beijing, covered by **QbitAI (量子位)** ([[Winners]](https://nlp.baidu.com/AIPai/WinList) · [[QbitAI]](https://mp.weixin.qq.com/s/-JSayfnewZ4zBSBTTnNdig)).
 
 <p>
-  <img src="./img/Baidu_1.jpg" height="165" alt="Baidu AI Competition 1" />
-  <img src="./img/Baidu_2.jpg" height="165" alt="Baidu AI Competition 2" />
-  <img src="./img/Baidu_3.jpg" height="165" alt="Baidu AI Competition 3" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Baidu_1.jpg" height="165" alt="Baidu AI Competition 1" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Baidu_2.jpg" height="165" alt="Baidu AI Competition 2" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Baidu_3.jpg" height="165" alt="Baidu AI Competition 3" />
 </p>
 
 <details>
@@ -129,6 +129,4 @@
 
 ---
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=JayceNing&show_icons=true&hide_border=true" alt="GitHub Stats" />
-</p>
+📫 Reach me at **jaycening@inspireomni.ai** or connect on [LinkedIn](https://www.linkedin.com/in/xinyu-ning-7276743b3/).

@@ -9,28 +9,28 @@
 
 <p>
   <a href="https://www.linkedin.com/in/xinyu-ning-7276743b3/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="24" alt="LinkedIn" />
   </a>
   <a href="mailto:jaycening@inspireomni.ai">
-    <img src="https://img.shields.io/badge/Email-jaycening%40inspireomni.ai-5E2B97?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-5E2B97?style=flat-square&logo=gmail&logoColor=white" height="24" alt="Email" />
   </a>
   <a href="https://qiwu.top/">
-    <img src="https://img.shields.io/badge/QiORobotics-qiwu.top-7430B2?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="QiORobotics" />
+    <img src="https://img.shields.io/badge/QiORobotics-7430B2?style=flat-square&logo=googlechrome&logoColor=white" height="24" alt="QiORobotics" />
   </a>
   <a href="https://www.xiaohongshu.com/user/profile/5fffae9b000000000100bfd2">
-    <img src="https://img.shields.io/badge/小红书-JayceNing-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" height="26" alt="小红书" />
+    <img src="https://img.shields.io/badge/小红书-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" height="24" alt="小红书" />
   </a>
   <a href="https://www.semanticscholar.org/author/Xinyu-Ning/2231792542">
-    <img src="https://img.shields.io/badge/Semantic%20Scholar-1857B6?style=flat-square&logo=semanticscholar&logoColor=white" height="26" alt="Semantic Scholar" />
+    <img src="https://img.shields.io/badge/Semantic%20Scholar-1857B6?style=flat-square&logo=semanticscholar&logoColor=white" height="24" alt="Semantic Scholar" />
   </a>
   <a href="https://www.researchgate.net/profile/Xinyu-Ning">
-    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" height="26" alt="ResearchGate" />
+    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" height="24" alt="ResearchGate" />
   </a>
   <a href="https://www.zhihu.com/people/XinyuNing">
-    <img src="https://img.shields.io/badge/知乎-0066FF?style=flat-square&logo=zhihu&logoColor=white" height="26" alt="知乎" />
+    <img src="https://img.shields.io/badge/知乎-0066FF?style=flat-square&logo=zhihu&logoColor=white" height="24" alt="知乎" />
   </a>
   <a href="https://jaycening.github.io/zh-cn/">
-    <img src="https://img.shields.io/badge/博客-HewWorkshop-24292F?style=flat-square&logo=gitbook&logoColor=white" height="26" alt="博客" />
+    <img src="https://img.shields.io/badge/博客-24292F?style=flat-square&logo=gitbook&logoColor=white" height="24" alt="博客" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@
 ### H1 双孢菇自动采摘机器人
 
 <p>
-  <img src="./img/h1_harvesting.jpg" width="680" alt="QiORobotics H1 双孢菇采摘机器人现场作业" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_harvesting.jpg" width="660" alt="QiORobotics H1 双孢菇采摘机器人现场作业" />
 </p>
 
 - **真实菇房产线落地**：面向高湿、密集簇生的商用双孢菇房，实现 **识别准确率 >99%**、**抓取成功率 >95%**、**分级采收破损率 <5%**，本体端侧实时运行。
@@ -86,17 +86,17 @@
 - **全国一等奖第一名（Rank 1 / 25,000+）** —— 第九届“大唐杯”全国大学生新一代信息通信技术大赛全国总决赛（2022）🥇
 
 <p>
-  <img src="./img/Datang_cup_2.jpg" height="190" alt="大唐杯全国第一 1" />
-  <img src="./img/Datang_cup_3.jpg" height="190" alt="大唐杯全国第一 2" />
-  <img src="./img/Datang_cup_1.jpg" height="190" alt="大唐杯全国第一 3" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Datang_cup_2.jpg" height="190" alt="大唐杯全国第一 1" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Datang_cup_3.jpg" height="190" alt="大唐杯全国第一 2" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Datang_cup_1.jpg" height="190" alt="大唐杯全国第一 3" />
 </p>
 
 - **百度认知 AI 创意赛（2022）** —— 创意开发组三等奖 🥉。在 ChatGPT 发布前基于文心 ERNIE 3.0 开发互动游戏，作为全国仅两支受邀队伍赴京演讲，获 **量子位（QbitAI）** 报道（[[获奖名单]](https://nlp.baidu.com/AIPai/WinList) · [[量子位报道]](https://mp.weixin.qq.com/s/-JSayfnewZ4zBSBTTnNdig)）。
 
 <p>
-  <img src="./img/Baidu_1.jpg" height="165" alt="百度认知AI创意赛 1" />
-  <img src="./img/Baidu_2.jpg" height="165" alt="百度认知AI创意赛 2" />
-  <img src="./img/Baidu_3.jpg" height="165" alt="百度认知AI创意赛 3" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Baidu_1.jpg" height="165" alt="百度认知AI创意赛 1" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Baidu_2.jpg" height="165" alt="百度认知AI创意赛 2" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Baidu_3.jpg" height="165" alt="百度认知AI创意赛 3" />
 </p>
 
 <details>
@@ -129,6 +129,4 @@
 
 ---
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=JayceNing&show_icons=true&hide_border=true" alt="GitHub Stats" />
-</p>
+📫 联系邮箱：**jaycening@inspireomni.ai** ｜ [LinkedIn](https://www.linkedin.com/in/xinyu-ning-7276743b3/) ｜ [小红书](https://www.xiaohongshu.com/user/profile/5fffae9b000000000100bfd2)
