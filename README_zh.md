@@ -3,7 +3,7 @@
 **[QiORobotics（启物科技）](https://qiwu.top/) 联合创始人 / CTO** —— 专注把具身智能与自主机器人落进真实农场与工厂。
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Jayce_new.jpg" width="100%" alt="Jayce Ning - Developer | AIer | Researcher" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Jayce_qio.jpg" width="100%" alt="Jayce Ning - Developer | AIer | Researcher | QiO Robotics" />
 </p>
 
 <p>

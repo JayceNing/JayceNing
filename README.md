@@ -3,7 +3,7 @@
 **Co-founder & CTO at [QiORobotics](https://qiwu.top/)** — shipping embodied AI and autonomous robots to real-world farms and factories.
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Jayce_new.jpg" width="100%" alt="Jayce Ning - Developer | AIer | Researcher" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Jayce_qio.jpg" width="100%" alt="Jayce Ning - Developer | AIer | Researcher | QiO Robotics" />
 </p>
 
 <p>
