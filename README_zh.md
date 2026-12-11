@@ -3,6 +3,10 @@
 **[QiORobotics（启物科技）](https://qiwu.top/) 联合创始人 / CTO** —— 专注把具身智能与自主机器人落进真实农场与工厂。
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Jayce_new.jpg" width="100%" alt="Jayce Ning - Developer | AIer | Researcher" />
+</p>
+
+<p>
   <a href="./README.md">English</a> ·
   <a href="./README_zh.md"><strong>中文</strong></a>
 </p>
@@ -46,7 +50,8 @@
 ### H1 双孢菇自动采摘机器人
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_harvesting.jpg" width="660" alt="QiORobotics H1 双孢菇采摘机器人现场作业" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_farm_aisle.jpg" width="49%" alt="QiORobotics H1 菇房整机作业现场" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_action_pick.jpg" width="49%" alt="QiORobotics H1 自主采摘与切根作业动态" />
 </p>
 
 - **真实菇房产线落地**：面向高湿、密集簇生的商用双孢菇房，实现 **识别准确率 >99%**、**抓取成功率 >95%**、**分级采收破损率 <5%**，本体端侧实时运行。
@@ -101,10 +106,21 @@
 
 <details>
   <summary>更多竞赛奖项（2023）</summary>
-  <ul>
-    <li><strong>全国人工智能应用场景创新挑战赛（CICAS 2023）</strong> —— 种子组一等奖 🥇（全国前 28 / 2,432）。</li>
-    <li><strong>第九届中国国际“互联网+”大学生创新创业大赛（2023）</strong> —— 北京赛区一等奖 🥇。</li>
-  </ul>
+  <br>
+
+  <h4>✨ 第九届中国国际“互联网+”大学生创新创业大赛（2023）</h4>
+  <p>北京赛区 <strong>一等奖</strong> 🥇。</p>
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Internet_plus.png" alt="互联网+获奖" height="280" />
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Internet_plus_product.gif" alt="互联网+产品展示" height="280" />
+  </p>
+
+  <h4>✨ 全国人工智能应用场景创新挑战赛 CICAS（2023）</h4>
+  <p>种子组 <strong>一等奖</strong> 🥇（全国前 28 / 2,432）。</p>
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/CICAS.png" alt="CICAS 获奖" height="280" />
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/qiwu_1.gif" alt="CICAS 演示" height="280" />
+  </p>
 </details>
 
 ---

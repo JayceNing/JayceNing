@@ -3,6 +3,10 @@
 **Co-founder & CTO at [QiORobotics](https://qiwu.top/)** — shipping embodied AI and autonomous robots to real-world farms and factories.
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Jayce_new.jpg" width="100%" alt="Jayce Ning - Developer | AIer | Researcher" />
+</p>
+
+<p>
   <a href="./README.md"><strong>English</strong></a> ·
   <a href="./README_zh.md">中文</a>
 </p>
@@ -46,7 +50,8 @@
 ### H1 Autonomous Mushroom Harvesting Robot
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_harvesting.jpg" width="660" alt="QiORobotics H1 autonomous mushroom harvesting robot in real growing room" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_farm_aisle.jpg" width="49%" alt="QiORobotics H1 fleet operating in real mushroom growing room" />
+  <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/h1_action_pick.jpg" width="49%" alt="QiORobotics H1 autonomous harvesting and root cutting in action" />
 </p>
 
 - **Real-world production deployment**: Designed for dense, high-humidity commercial button-mushroom farms — **>99% recognition**, **>95% grasp success**, **<5% damage rate**, running entirely on-device.
@@ -101,10 +106,21 @@
 
 <details>
   <summary>More Competition Awards (2023)</summary>
-  <ul>
-    <li><strong>CICAS 2023</strong> — First Prize 🥇 (Seed Group, Top 28 / 2,432), China's Innovation Challenge on AI Application Scene.</li>
-    <li><strong>9th China International "Internet+" Competition (2023)</strong> — First Prize 🥇 (Beijing Division).</li>
-  </ul>
+  <br>
+
+  <h4>✨ Internet+ Competition (2023)</h4>
+  <p>The <strong>First Prize</strong> 🥇 in the Beijing Division of the <strong>9th China International "Internet+" University Students Innovation and Entrepreneurship Competition</strong>.</p>
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Internet_plus.png" alt="Internet+ Award" height="280" />
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/Internet_plus_product.gif" alt="Internet+ Product" height="280" />
+  </p>
+
+  <h4>✨ CICAS (2023)</h4>
+  <p>The <strong>First Prize</strong> 🥇 in the Seed Group of the <strong>2023 First China's Innovation Challenge on Artificial Intelligence Application Scene (CICAS2023)</strong> — Rank &lt; 28 / 2,432.</p>
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/CICAS.png" alt="CICAS Award" height="280" />
+    <img src="https://cdn.jsdelivr.net/gh/JayceNing/JayceNing@main/img/qiwu_1.gif" alt="CICAS Demo" height="280" />
+  </p>
 </details>
 
 ---
