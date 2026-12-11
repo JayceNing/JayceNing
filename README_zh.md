@@ -24,6 +24,9 @@
   <a href="https://www.xiaohongshu.com/user/profile/5fffae9b000000000100bfd2">
     <img src="https://img.shields.io/badge/小红书-FF2442?style=flat-square&logo=xiaohongshu&logoColor=white" height="24" alt="小红书" />
   </a>
+  <a href="https://scholar.google.com.hk/citations?user=eGbSiNoAAAAJ&hl=zh-CN">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" height="24" alt="Google Scholar" />
+  </a>
   <a href="https://www.semanticscholar.org/author/Xinyu-Ning/2231792542">
     <img src="https://img.shields.io/badge/Semantic%20Scholar-1857B6?style=flat-square&logo=semanticscholar&logoColor=white" height="24" alt="Semantic Scholar" />
   </a>
